@@ -4,13 +4,10 @@
 
 <p align="center"><sub>鳴瀬しろは · <a href="https://key.visualarts.gr.jp/summer/">Summer Pockets</a> · © VISUAL ARTS/Key</sub></p>
 
-<p align="center"><sub>✦ WELCOME TO MY LITTLE CORNER OF THE INTERNET ✦</sub></p>
-
 <h1 align="center">Hi, I'm shiroha 🌊</h1>
 
 <p align="center">
-  <b>把好奇心写进代码，把想象变成日常。</b><br />
-  <sub>A little curiosity, a little code, a world of possibilities.</sub>
+  把好奇心写进代码，把想象变成日常。
 </p>
 
 <p align="center">
@@ -23,7 +20,7 @@
 
 ---
 
-### ☁️ About this little world
+### About
 
 欢迎来到我的代码小屋。这里收集了一些关于 **AI 记忆、机器人和创意交互** 的探索。
 
@@ -33,7 +30,7 @@
 
 **工具箱** &nbsp; `Python` · `C++` · `ROS` · `Dify` · `Mem0` · `Docker`
 
-### ✨ Selected projects
+### Projects
 
 #### 🧠 [mem0-dify](https://github.com/shiroha777777/mem0-dify)
 
@@ -55,6 +52,15 @@ Pioneer 3-AT 自主导航与垃圾检测演示系统，包含仿真和多机部�
 
 <sub>课程项目 · 此仓库为 <a href="https://github.com/shiroha777/ELEC70015_Human-Centered-Robotics-2026_Imperial">原项目</a> 的 Fork。</sub>
 
+### Open source
+
+也会使用开源工具，修复遇到的问题。近期合入的一些改动：
+
+- **skills** · [识别 Windows 本地技能路径](https://github.com/vercel-labs/skills/pull/2786)，[检查更新时提供版本对比链接](https://github.com/vercel-labs/skills/pull/2787)。
+- **Linger** · [按用户选择的安装盘检查本地模型](https://github.com/simplexai-labs/linger/pull/233)。
+- **CodeGraphContext** · [查询调用者时，避免混入其他文件的同名函数](https://github.com/CodeGraphContext/CodeGraphContext/pull/1912)。
+- **mcpc** · [原样输出资源和技能文本，避免额外换行影响文件校验](https://github.com/apify/mcpc/pull/524)。
+
 ---
 
 <p align="center">
@@ -62,4 +68,3 @@ Pioneer 3-AT 自主导航与垃圾检测演示系统，包含仿真和多机部�
   <sub>今天也，向前一小步。</sub>
 </p>
 
-<p align="center"><sub>Thanks for stopping by. See you in the next commit. ✦</sub></p>
