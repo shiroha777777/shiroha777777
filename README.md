@@ -54,7 +54,7 @@ Pioneer 3-AT 自主导航与垃圾检测演示系统，包含仿真和多机部�
 
 ### Open source
 
-也会使用开源工具，修复遇到的问题。近期合入的一些改动：
+也会使用开源工具，修复遇到的问题。
 
 - **skills** · [识别 Windows 本地技能路径](https://github.com/vercel-labs/skills/pull/2786)，[检查更新时提供版本对比链接](https://github.com/vercel-labs/skills/pull/2787)。
 - **Linger** · [按用户选择的安装盘检查本地模型](https://github.com/simplexai-labs/linger/pull/233)。
