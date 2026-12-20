@@ -17,15 +17,18 @@
 
 ## 开源贡献
 
-一些已合并的改动，主要围绕 Agent 工具、本地环境兼容和错误处理：
+[![2026 年 11 至 12 月的六次合并，按 UTC 日期排列](./assets/merge-route.png)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashiroha777777&type=pullrequests)
 
-- **[Semantic Router](https://github.com/vllm-project/semantic-router/pull/8857)**：保留 Valkey 索引检查的真实错误，避免把连接或权限问题当作索引不存在。
-- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pull/3722)**：CLI 支持从 JSON 文件更新网络出口规则，表达 IP/CIDR 与端口范围。
-- **skills**：[识别 Windows 本地技能路径](https://github.com/vercel-labs/skills/pull/2786)，[检查更新时提供版本对比链接](https://github.com/vercel-labs/skills/pull/2787)。
-- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext/pull/1912)**：查询调用者时，避免混入其他文件的同名函数。
-- **[Linger](https://github.com/simplexai-labs/linger/pull/233)**：按用户选择的安装盘检查本地模型。
+| 已合并 | 项目 | 改动 |
+| --- | --- | --- |
+| [#233](https://github.com/simplexai-labs/linger/pull/233) | [Linger](https://github.com/simplexai-labs/linger) | 按用户选择的安装盘检查本地模型。 |
+| [#1912](https://github.com/CodeGraphContext/CodeGraphContext/pull/1912) | [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 查找调用者时，排除其他文件里的同名函数。 |
+| [#2787](https://github.com/vercel-labs/skills/pull/2787) | [skills](https://github.com/vercel-labs/skills) | 检查更新时，提供两个版本的对比链接。 |
+| [#2786](https://github.com/vercel-labs/skills/pull/2786) | [skills](https://github.com/vercel-labs/skills) | 在 Windows 上将 `.\my-skill` 识别为本地目录。 |
+| [#8857](https://github.com/vllm-project/semantic-router/pull/8857) | [Semantic Router](https://github.com/vllm-project/semantic-router) | 索引检查失败时，保留 Valkey 返回的连接或权限错误。 |
+| [#3722](https://github.com/opensandbox-group/OpenSandbox/pull/3722) | [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | 从 JSON 文件读取网络出口规则，支持 IP/CIDR 和端口范围。 |
 
-更多改动见[已合并的 PR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashiroha777777&type=pullrequests)。
+[查看全部已合并的 PR →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashiroha777777&type=pullrequests)
 
 ## 平时使用
 
