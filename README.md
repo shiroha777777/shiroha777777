@@ -17,7 +17,7 @@
 
 ## 开源贡献
 
-[![2026 年 11 至 12 月的六次合并，按 UTC 日期排列](./assets/merge-route.png)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashiroha777777&type=pullrequests)
+[![夜航 · 过去一年每天的 GitHub 贡献，渡轮经过活跃日期时升起星光](https://raw.githubusercontent.com/shiroha777777/shiroha777777/ferry/ferry.svg)](https://raw.githubusercontent.com/shiroha777777/shiroha777777/ferry/ferry.svg)
 
 | 已合并 | 项目 | 改动 |
 | --- | --- | --- |
